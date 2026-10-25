@@ -15,3 +15,8 @@
 
 12000 saved in meera account
 4000 paid from that account for emi
+
+Paid by me: ₹22,459
+Owed to Rohit: ₹28,643
+Owed to Behna: ₹3,409
+Total owed: ₹32,052
