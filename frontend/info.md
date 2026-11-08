@@ -5,7 +5,7 @@
 -> fifth installment => 7489 paid by rohit
 -> sixth installment => 4000 paid by rohit & 3409 paid by behna
 -> seventh installment => 7013 paid by me.
--> eighth installment => 5000 by me till now
+-> eighth installment => 7000 paid by me
 -> ninth installment => 
 -> tenth installment => 
 -> eleventh installment => 
@@ -13,7 +13,7 @@
 
 2000 for something from rohit
 
-Paid by me: ₹22,459 + 5000
+Paid by me: ₹22,459 + 7000
 Owed to Rohit: ₹28,643
 Owed to Behna: ₹3,409
 Total owed: ₹32,052
