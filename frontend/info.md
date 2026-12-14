@@ -7,7 +7,7 @@
 -> seventh installment => 7013 paid by me.
 -> eighth installment => 7000 paid by me
 -> ninth installment => 7000 paid by me
--> tenth installment => 
+-> tenth installment => 7000 paid by me
 -> eleventh installment => 
 -> twelvth installment => 
 
