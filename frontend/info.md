@@ -6,7 +6,7 @@
 -> sixth installment => 4000 paid by rohit & 3409 paid by behna
 -> seventh installment => 7013 paid by me.
 -> eighth installment => 7000 paid by me
--> ninth installment => 
+-> ninth installment => 7000 paid by me
 -> tenth installment => 
 -> eleventh installment => 
 -> twelvth installment => 
