@@ -1,13 +1,13 @@
--> first installment => 7723 - paid by me 
--> second installment => 7723 - paid by me
--> third installment => 7654 - paid by rohit 
--> fourth installment => 7500 - paid by rohit
--> fifth installment => 7489 paid by rohit
--> sixth installment => 4000 paid by rohit & 3409 paid by behna
--> seventh installment => 7013 paid by me.
--> eighth installment => 7000 paid by me
--> ninth installment => 7000 paid by me
--> tenth installment => 7000 paid by me
+-> first installment => 7723 - paid by me - mar
+-> second installment => 7723 - paid by me - apr
+-> third installment => 7654 - paid by rohit - may
+-> fourth installment => 7500 - paid by rohit - june 
+-> fifth installment => 7489 paid by rohit - july
+-> sixth installment => 4000 paid by rohit & 3409 paid by behna - aug
+-> seventh installment => 7013 paid by me. - sep
+-> eighth installment => 7000 paid by me - oct
+-> ninth installment => 7000 paid by me - nov
+-> tenth installment => 7000 paid by me - dec
 -> eleventh installment => 
 -> twelvth installment => 
 
